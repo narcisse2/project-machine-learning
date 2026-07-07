@@ -1,0 +1,18 @@
+1. session sport de combat : ( 1,5 h ) : date
+
+Strength/cardio 
+Speed
+Technics.
+
+
+2. How many attack from Opponent i can take 
+opponent 1 
+Kick : int 
+Punch : int 
+takedown:{how many take down? : int
+[
+    can i defense from takedown: yes, no
+      how long a fighter can hold a dominant position (after a takedown) before the opponent has to tap? : int (time)
+]
+}
+opponent 2..
